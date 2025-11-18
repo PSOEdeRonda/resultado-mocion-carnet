@@ -8,8 +8,12 @@
     <!-- Carga de Tailwind CSS (Misma configuración que la página principal) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
+        /* Universal Reset for better cross-browser/cross-environment compatibility */
+        * {
+            box-sizing: border-box;
+        }
         /* Configuración de Fuente y Estilos (Reutilizado) */
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
         body {
             font-family: 'Inter', sans-serif;
             background-color: #f7f9fb;
@@ -41,32 +45,40 @@
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
             margin-top: 10px;
         }
-        /* COLORES: PSOE/A FAVOR = ROJO; PP/EN CONTRA = AZUL */
-        .vote-yes { background-color: #dc2626; /* red-600 */ } 
+
+        /* COLORES DEFINIDOS */
+        /* PP / EN CONTRA */
         .vote-no { background-color: #1d4ed8; /* blue-700 */ } 
-        .vote-abstention { background-color: #f59e0b; /* amber-500 */ }
+        /* PSOE / A FAVOR */
+        .vote-psoe { background-color: #dc2626; /* red-600 */ } 
+        /* CON MÁLAGA / A FAVOR */
+        .vote-conmalaga { background-color: #9333ea; /* purple-600 */ }
+        /* VOX / ABSTENCIÓN */
+        .vote-vox { background-color: #16a34a; /* green-600 */ }
         
     </style>
 </head>
 <body class="text-gray-800">
 
-    <!-- HERO SECTION: MOCIÓN COMPLETA -->
+    <!-- SECCIÓN 1: HERO SECTION - MOCIÓN COMPLETA -->
     <header class="bg-gray-900 text-white pt-16 pb-28 relative overflow-hidden shadow-2xl">
-        <div class="absolute inset-0 bg-repeat opacity-5" style="background-image: url('data:image/svg+xml;utf8,<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"%23ffffff\"/></svg>');"></div>
+        <div class="absolute inset-0 bg-repeat opacity-5" style="background-image: url('data:image:svg+xml;utf8,<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"%23ffffff\"/></svg>');"></div>
         
-        <div class="container mx-auto px-4 max-w-4xl text-center relative z-10">
+        <!-- Contenedor ampliado a max-w-6xl y centrado -->
+        <div class="container mx-auto px-4 max-w-6xl text-center relative z-10">
             
             <!-- Subtítulo en ROJO (Color del proponente) -->
-            <div class="text-2xl sm:text-3xl font-black text-red-500 mb-3 uppercase tracking-widest">
+            <div class="text-lg sm:text-xl md:text-2xl font-black text-red-500 mb-3 uppercase tracking-widest">
                 PROPUESTA DEL GRUPO SOCIALISTA
             </div>
             
-            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 leading-tight">
+            <!-- Título Principal - Tamaño ajustado y leading más compacto -->
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-extrabold mb-4 leading-snug lg:leading-tight">
                 Moción de Rescate del Servicio de Exámenes
             </h1>
             
             <!-- Frase con el Grupo Popular en AZUL -->
-            <p class="text-xl sm:text-2xl font-light text-gray-300 mb-10">
+            <p class="text-lg sm:text-xl md:text-2xl font-light text-gray-300 mb-10">
                 Texto íntegro de la Propuesta que el <strong class="font-bold text-blue-400">Grupo Popular</strong> de la Diputación votó en contra.
             </p>
             
@@ -81,7 +93,7 @@
     <section class="py-16 md:py-24 bg-white">
         <div class="container mx-auto px-4 max-w-5xl">
             <!-- Título de la sección en ROJO (resaltando la acción positiva) -->
-            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-10 text-gray-900 border-b-2 border-red-500 pb-3">MOCIÓN COMPLETA DEL GRUPO SOCIALISTA</h2>
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-10 text-gray-900 border-b-2 border-red-500 pb-3">MOCIÓN COMPLETA DEL GRUPO SOCIALISTA </h2>
             
             <div class="motion-document p-6 md:p-12 rounded-xl shadow-xl text-gray-700 text-lg">
                 <p class="text-right text-sm italic mb-4">Pleno de la Excma. Diputación Provincial de Málaga</p>
@@ -130,15 +142,17 @@
                     </p>
                 </div>
 
-                <!-- Título de ACUERDOS en ROJO -->
-                <h3 class="text-2xl font-bold mt-10 mb-4 text-gray-900 border-b pb-2 border-gray-200 text-red-600">ACUERDOS QUE SE PROPONEN (Voto del PSOE)</h3>
+                <!-- Título de ACUERDOS - AHORA CON FONDO ROJO Y TEXTO BLANCO -->
+                <div class="bg-red-600 rounded-md py-2 px-4 mb-4 mt-10">
+                    <h3 class="text-2xl font-bold text-white text-center">ACUERDOS QUE SE PROPONEN (Voto del PSOE)</h3>
+                </div>
                 
-                <ol class="list-decimal list-inside mt-4 text-gray-700 space-y-4 text-left text-lg pl-5">
-                    <!-- Acuerdos propuestos en ROJO -->
-                    <li class="font-semibold text-red-700">
+                <!-- LISTA DE ACUERDOS - TEXTO EN NEGRO ESTÁNDAR -->
+                <ol class="list-decimal list-inside mt-4 text-gray-800 space-y-4 text-left text-lg pl-5">
+                    <li class="font-semibold text-gray-900">
                          Instar a la Diputación Provincial de Málaga a que asuma el coste del equipamiento informático y las conexiones (donde sea necesario) para las dos aulas de titularidad municipal existentes en Antequera y Ronda, destinadas a la realización de las pruebas teóricas para la obtención del permiso de conducción.
                     </li>
-                    <li class="font-semibold text-red-700">
+                    <li class="font-semibold text-gray-900">
                          Dar traslado del presente acuerdo a la Jefatura Provincial de Tráfico y a los Ayuntamientos de Antequera y Ronda, así como a los grupos políticos que forman parte de sus respectivos plenos corporativos.
                     </li>
                 </ol>
@@ -148,7 +162,7 @@
         </div>
     </section>
     
-    <!-- SECCIÓN 3: RESULTADO DE LA VOTACIÓN (INFOGRAFÍA MEJORADA) -->
+    <!-- SECCIÓN 3: RESULTADO DE LA VOTACIÓN (INFOGRAFÍA CORREGIDA con order- y colores) -->
     <section class="py-16 md:py-24 bg-gray-100">
         <div class="container mx-auto px-4 max-w-5xl">
             <h2 class="text-3xl sm:text-4xl font-bold text-center mb-10 text-gray-900">EL RESULTADO DE LA VOTACIÓN</h2>
@@ -158,56 +172,76 @@
                     Así se votó la moción de rescate de los 25.000€ en el Pleno de la Diputación de Málaga. La Corporación tiene <strong class="font-extrabold text-gray-900">31 diputados</strong>.
                 </p>
                 
-                <!-- 1. RESUMEN DE VOTOS (GRID CLARO) -->
-                <div class="grid grid-cols-2 gap-4 mb-8 text-center">
-                    
-                    <!-- VOTOS EN CONTRA (GRUPO POPULAR) - AZUL -->
-                    <div class="p-6 rounded-xl bg-blue-50 border-4 border-blue-700 shadow-lg">
-                        <p class="text-5xl font-black text-blue-700">16 ❌</p>
-                        <p class="text-lg font-bold mt-2 text-blue-700">GRUPO POPULAR</p>
-                        <p class="text-sm text-gray-600">(Mayoría de Gobierno)</p>
+                <!-- 1. RESUMEN DE VOTOS (GRID CLARO DE 3 COLUMNAS) -->
+                <div class="grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-8 mb-8 text-center">
+
+                    <!-- VOTOS EN CONTRA (GRUPO POPULAR) - AZUL (18) -->
+                    <div class="p-4 sm:p-6 rounded-xl bg-blue-50 border-4 border-blue-700 shadow-lg flex flex-col justify-center items-center order-1 md:order-2">
+                        <p class="text-4xl sm:text-5xl font-black text-blue-700">18 ❌</p>
+                        <p class="text-base sm:text-lg font-bold mt-2 text-blue-700">GRUPO POPULAR</p>
+                        <p class="text-xs sm:text-sm text-gray-600">(Voto en Contra)</p>
                     </div>
 
-                    <!-- VOTOS A FAVOR (OPOSICIÓN) - ROJO -->
-                    <div class="p-6 rounded-xl bg-red-50 border-4 border-red-600 shadow-lg">
-                        <p class="text-5xl font-black text-red-600">15 ✅</p>
-                        <p class="text-lg font-bold mt-2 text-red-600">OPOSICIÓN</p>
-                        <p class="text-sm text-gray-600">(PSOE, Con Málaga, Vox)</p>
+                    <!-- VOTOS A FAVOR (OPOSICIÓN) - Morado y Rojo (11 en total) -->
+                    <!-- Unificamos en "Oposición" para la tarjeta, pero se desglosa en la barra. -->
+                    <div class="p-4 sm:p-6 rounded-xl bg-red-50 border-4 border-red-600 shadow-lg flex flex-col justify-center items-center order-2 md:order-1">
+                        <p class="text-4xl sm:text-5xl font-black text-red-600">11 ✅</p>
+                        <p class="text-base sm:text-lg font-bold mt-2 text-red-600">OPOSICIÓN</p>
+                        <p class="text-xs sm:text-sm text-gray-600">(10 PSOE, 1 Con Málaga)</p>
+                    </div>
+                    
+                    <!-- VOTOS ABSTENCIÓN (VOX) - VERDE (2) -->
+                    <div class="p-4 sm:p-6 rounded-xl bg-green-50 border-4 border-green-600 shadow-lg flex flex-col justify-center items-center order-3 md:order-3">
+                        <p class="text-4xl sm:text-5xl font-black text-green-600">2 ⚪</p>
+                        <p class="text-base sm:text-lg font-bold mt-2 text-green-600">VOX</p>
+                        <p class="text-xs sm:text-sm text-gray-600">(Abstención)</p>
                     </div>
                 </div>
 
-                <!-- 2. BARRA VISUAL DE REPRESENTACIÓN (SIN TEXTO SOBREPUESTO) -->
+                <!-- 2. BARRA VISUAL DE REPRESENTACIÓN (Segmentada en 4) -->
                 <p class="text-center text-sm font-semibold mb-2 text-gray-700">Representación Proporcional de la Votación (31 Diputados)</p>
                 <div class="vote-bar h-10">
-                    <!-- PP (VOTO EN CONTRA): 16 Diputados (51.6%) - AZUL -->
-                    <div class="vote-no relative flex items-center justify-start text-white font-bold px-3" style="width: 51.6%;">
-                        <!-- Solo muestra el número de votos para claridad visual -->
-                        <span class="text-base font-bold">16</span>
+                    <!-- PP (VOTO EN CONTRA): 18 Diputados (58.06%) - AZUL -->
+                    <div class="vote-no relative flex items-center justify-start text-white font-bold px-3" style="width: 58.06%;">
+                        <span class="text-base font-bold">18</span>
                     </div>
-                    <!-- PSOE + Otros (VOTO A FAVOR): 15 Diputados (48.4%) - ROJO -->
-                    <div class="vote-yes relative flex items-center justify-end text-white font-bold px-3" style="width: 48.4%;">
-                        <!-- Solo muestra el número de votos para claridad visual -->
-                        <span class="text-base font-bold">15</span>
+
+                    <!-- PSOE (VOTO A FAVOR): 10 Diputados (32.26%) - ROJO -->
+                    <div class="vote-psoe relative flex items-center justify-center text-white font-bold px-3" style="width: 32.26%;">
+                        <span class="text-base font-bold">10</span>
+                    </div>
+
+                    <!-- CON MÁLAGA (VOTO A FAVOR): 1 Diputado (3.23%) - MORADO -->
+                    <div class="vote-conmalaga relative flex items-center justify-center text-white font-bold px-1" style="width: 3.23%;">
+                        <span class="text-base font-bold">1</span>
+                    </div>
+
+                    <!-- VOX (ABSTENCIÓN): 2 Diputados (6.45%) - VERDE -->
+                    <div class="vote-vox relative flex items-center justify-end text-white font-bold px-3" style="width: 6.45%;">
+                        <span class="text-base font-bold">2</span>
                     </div>
                 </div>
 
-                <div class="flex justify-between text-sm mt-3 font-semibold text-gray-700">
-                    <p class="text-blue-700">Votos en Contra (Mayoría)</p>
-                    <p class="text-red-600">Votos a Favor (Oposición)</p>
+                <!-- Etiquetas de la barra de votación (Grid de 4 columnas para alinear) -->
+                <div class="grid grid-cols-4 text-xs sm:text-sm mt-3 font-semibold text-gray-700">
+                    <p class="text-blue-700 text-left">PP (18)</p>
+                    <p class="text-red-600 text-center">PSOE (10)</p>
+                    <p class="text-purple-600 text-center">Con Málaga (1)</p>
+                    <p class="text-green-600 text-right">VOX (2)</p>
                 </div>
                 
                 <!-- CAJA DE RESULTADO -->
                 <div class="mt-8 text-center bg-gray-100 p-6 rounded-lg border border-red-300"> 
                     <p class="text-2xl font-extrabold text-red-700">MOCIÓN RECHAZADA</p>
                     <p class="text-lg text-gray-800 mt-2">
-                        La mayoría absoluta del <strong class="text-blue-700">Partido Popular (16 votos)</strong> en la Diputación de Málaga rechazó la propuesta, asegurando su fracaso por un solo voto de diferencia.
+                        La <strong class="text-blue-700">Mayoría Absoluta del Partido Popular (18 votos)</strong> rechazó la propuesta, pese a contar con el apoyo unánime de la Oposición (<strong class="text-red-700">PSOE</strong> y <strong class="text-purple-700">Con Málaga</strong>, 11 votos). La abstención de <strong class="text-green-700">VOX</strong> (2 votos) no modificó el resultado.
                     </p>
                 </div>
                 
                 <!-- CTA Secundario Volver -->
                 <div class="text-center mt-12">
                      <a href="https://psoederonda.github.io/examenes-carnet/" target="_blank" class="cta-button inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full text-lg shadow-xl uppercase tracking-wider transition duration-300">
-                        ¡PASA A LA ACCIÓN! &rarr;
+                         ¡PASA A LA ACCIÓN! &rarr;
                     </a>
                 </div>
             </div>
