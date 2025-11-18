@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moción Completa Rechazada por el PP en Diputación</title>
+    
+    <!-- Carga de Tailwind CSS (Misma configuración que la página principal) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuración de Fuente y Estilos (Reutilizado) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+            color: #1f2937;
+        }
+        
+        .cta-button {
+            transition: all 0.3s ease-in-out;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.02);
+            /* Sombra roja para el botón principal */
+            box-shadow: 0 10px 20px rgba(220, 38, 38, 0.4); 
+        }
+        
+        /* Estilo para el bloque de Moción (Simula un documento) */
+        .motion-document {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            line-height: 1.6;
+        }
+        
+        /* Estilos específicos para la Infografía (Barra de Votación) */
+        .vote-bar {
+            height: 40px;
+            display: flex;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 10px;
+        }
+        /* COLORES: PSOE/A FAVOR = ROJO; PP/EN CONTRA = AZUL */
+        .vote-yes { background-color: #dc2626; /* red-600 */ } 
+        .vote-no { background-color: #1d4ed8; /* blue-700 */ } 
+        .vote-abstention { background-color: #f59e0b; /* amber-500 */ }
+        
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- HERO SECTION: MOCIÓN COMPLETA -->
+    <header class="bg-gray-900 text-white pt-16 pb-28 relative overflow-hidden shadow-2xl">
+        <div class="absolute inset-0 bg-repeat opacity-5" style="background-image: url('data:image/svg+xml;utf8,<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"%23ffffff\"/></svg>');"></div>
+        
+        <div class="container mx-auto px-4 max-w-4xl text-center relative z-10">
+            
+            <!-- Subtítulo en ROJO (Color del proponente) -->
+            <div class="text-2xl sm:text-3xl font-black text-red-500 mb-3 uppercase tracking-widest">
+                PROPUESTA DEL GRUPO SOCIALISTA
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 leading-tight">
+                Moción de Rescate del Servicio de Exámenes
+            </h1>
+            
+            <!-- Frase con el Grupo Popular en AZUL -->
+            <p class="text-xl sm:text-2xl font-light text-gray-300 mb-10">
+                Texto íntegro de la Propuesta que el <strong class="font-bold text-blue-400">Grupo Popular</strong> de la Diputación votó en contra.
+            </p>
+            
+            <!-- Botón CTA Principal para VOLVER A LA CAMPAÑA en ROJO -->
+            <a href="https://psoederonda.github.io/examenes-carnet/" target="_blank" class="cta-button inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-10 rounded-full text-lg shadow-xl uppercase tracking-wider transition duration-300">
+                &larr; VOLVER A LA CAMPAÑA
+            </a>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 2: TEXTO COMPLETO DE LA MOCIÓN -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <!-- Título de la sección en ROJO (resaltando la acción positiva) -->
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-10 text-gray-900 border-b-2 border-red-500 pb-3">MOCIÓN COMPLETA DEL GRUPO SOCIALISTA</h2>
+            
+            <div class="motion-document p-6 md:p-12 rounded-xl shadow-xl text-gray-700 text-lg">
+                <p class="text-right text-sm italic mb-4">Pleno de la Excma. Diputación Provincial de Málaga</p>
+                
+                <h3 class="text-2xl font-bold mb-4 text-gray-900 border-b pb-2 border-gray-200">EXPOSICIÓN DE MOTIVOS</h3>
+                
+                <div class="mb-6 text-gray-800 text-base space-y-4">
+                    <p>
+                        El Reglamento General de Conductores, aprobado por el Real Decreto 818/2009, de 8 de mayo, establece que corresponde a las Jefaturas Provinciales de Tráfico la convocatoria y organización de las pruebas de control de conocimientos necesarias para la obtención de los permisos o licencias de conducción, las cuales se realizarán, con carácter general, mediante procedimientos informáticos.
+                    </p>
+                    <p>
+                        Actualmente, la Jefatura Provincial de Tráfico se desplaza a determinadas localidades que disponen de aulas habilitadas para la realización de dichas pruebas. No obstante, muchas de ellas carecen de los medios informáticos adecuados, como ocurre en los casos de Antequera y Ronda. Por este motivo, resulta necesario actualizar las instalaciones de estos espacios para garantizar su adecuación a lo dispuesto en el Reglamento.
+                    </p>
+                    <p>
+                        Con el fin de solventar esta situación, la Jefatura Central de Tráfico ha propuesto a diversos ayuntamientos andaluces la formalización de un convenio de colaboración para la implantación de aulas informatizadas en las que realizar los exámenes teóricos organizados por las Jefaturas Provinciales. Entre los municipios incluidos en esta propuesta se encuentran los ayuntamientos de Antequera y Ronda.
+                    </p>
+                    <p>
+                        El borrador de convenio establece que los ayuntamientos asumirán la adecuación de un local adecuado -con conexión a Internet-, dotado del mobiliario y de los equipos informáticos necesarios. Por su parte, la Dirección General de Tráfico se compromete a mantener la realización de las pruebas teóricas en estos municipios y a efectuar, al menos una vez al mes, las convocatorias correspondientes para la obtención del permiso de conducción en las aulas habilitadas por los consistorios.
+                    </p>
+                    <p>
+                        En el caso de Ronda, el aula o local de titularidad municipal ya existe y fue cedido en 2009 a la asociación de autoescuelas de la ciudad por el equipo de gobierno municipal de entonces. Posteriormente, la asociación ha llevado a cabo obras de adecuación del local, por lo que el Ayuntamiento únicamente tendría que dotarlo de los equipos informáticos que exige el Reglamento, de modo que los ciudadanos puedan examinarse en las mismas condiciones que en las instalaciones de la Jefatura Provincial de Tráfico.
+                    </p>
+                    <p>
+                        En Antequera la situación es similar: el aula municipal, ubicada en la Escuela de Empresas, ya se utiliza para la realización de exámenes, por lo que el Ayuntamiento solo debería asumir las conexiones (de no haberlas) y los equipos informáticos.
+                    </p>
+                    <p>
+                        De los convenios propuestos por la Jefatura Central de Tráfico a los ayuntamientos andaluces, 18 ya han sido firmados y 14 se encuentran actualmente en tramitación, lo que demuestra el éxito y aceptación de esta medida en el conjunto de la Comunidad Autónoma.
+                    </p>
+                    <p>
+                        Sin embargo, los alcaldes de Antequera y Ronda no han valorado esta iniciativa como una oportunidad para garantizar la continuidad de un servicio esencial para sus vecinos y los de la comarca, sino como un nuevo motivo de confrontación con el Gobierno de España, anteponiendo intereses partidistas a las necesidades reales de sus municipios. Ambos han manifestado públicamente que la propuesta supone un "chantaje" del Gobierno Central y han cifrado la inversión necesaria en unos 125.000 €, calificándola de "nuevo ataque" a los municipios del interior.
+                    </p>
+                    <p>
+                        Desde el Grupo Socialista consideramos que, lejos de convertir este asunto en un nuevo instrumento de disputa política, lo que procede es fomentar la cooperación institucional y la búsqueda de soluciones que aseguren la igualdad de oportunidades para los jóvenes de todas las comarcas de la provincia, especialmente aquellas más despobladas o con menores recursos.
+                    </p>
+                    <p>
+                        Debe recordarse que una parte muy importante de las personas que se examinan del permiso de conducir en Antequera y Ronda proceden de los pueblos colindantes, que forman parte de sus respectivas áreas de influencia y comarcas.
+                    </p>
+                    <p>
+                        Por otra parte, la Diputación Provincial de Málaga dispone de recursos económicos suficientes, tal como se demuestra con el patrocinio de numerosos eventos y apoyo a proyectos de elevado coste, como la cubierta de la Catedral de Málaga o la nueva sede judicial de Torremolinos.
+                    </p>
+                    <p>
+                        Por todo ello, y teniendo en cuenta que los alcaldes de Antequera y Ronda no parecen dispuestos a asumir la inversión necesaria -una cuantía muy inferior a la destinada por la Diputación a otros proyectos-, se considera conveniente que la institución provincial financie el equipamiento de estas aulas, garantizando así que los jóvenes de las comarcas de Antequera y Ronda puedan seguir examinándose en estos municipios, sin verse obligados a desplazarse a localidades más lejanas.
+                    </p>
+                    <p>
+                        Es necesario y oportuno este pequeño esfuerzo económico de la Diputación de Málaga para mantener la cooperación actual y poder continuar con la celebración de estas pruebas en los municipios de Antequera y Ronda. No podemos permitir que la actitud de los alcaldes de estas localidades pongan en peligro un servicio especialmente importante para los jóvenes de estas dos comarcas del interior de nuestra provincia.
+                    </p>
+                </div>
+
+                <!-- Título de ACUERDOS en ROJO -->
+                <h3 class="text-2xl font-bold mt-10 mb-4 text-gray-900 border-b pb-2 border-gray-200 text-red-600">ACUERDOS QUE SE PROPONEN (Voto del PSOE)</h3>
+                
+                <ol class="list-decimal list-inside mt-4 text-gray-700 space-y-4 text-left text-lg pl-5">
+                    <!-- Acuerdos propuestos en ROJO -->
+                    <li class="font-semibold text-red-700">
+                         Instar a la Diputación Provincial de Málaga a que asuma el coste del equipamiento informático y las conexiones (donde sea necesario) para las dos aulas de titularidad municipal existentes en Antequera y Ronda, destinadas a la realización de las pruebas teóricas para la obtención del permiso de conducción.
+                    </li>
+                    <li class="font-semibold text-red-700">
+                         Dar traslado del presente acuerdo a la Jefatura Provincial de Tráfico y a los Ayuntamientos de Antequera y Ronda, así como a los grupos políticos que forman parte de sus respectivos plenos corporativos.
+                    </li>
+                </ol>
+
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- SECCIÓN 3: RESULTADO DE LA VOTACIÓN (INFOGRAFÍA MEJORADA) -->
+    <section class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-10 text-gray-900">EL RESULTADO DE LA VOTACIÓN</h2>
+            
+            <div class="bg-white p-8 md:p-12 rounded-xl shadow-2xl border-b-4 border-red-600"> 
+                <p class="text-xl text-center mb-8 font-medium text-gray-800">
+                    Así se votó la moción de rescate de los 25.000€ en el Pleno de la Diputación de Málaga. La Corporación tiene <strong class="font-extrabold text-gray-900">31 diputados</strong>.
+                </p>
+                
+                <!-- 1. RESUMEN DE VOTOS (GRID CLARO) -->
+                <div class="grid grid-cols-2 gap-4 mb-8 text-center">
+                    
+                    <!-- VOTOS EN CONTRA (GRUPO POPULAR) - AZUL -->
+                    <div class="p-6 rounded-xl bg-blue-50 border-4 border-blue-700 shadow-lg">
+                        <p class="text-5xl font-black text-blue-700">16 ❌</p>
+                        <p class="text-lg font-bold mt-2 text-blue-700">GRUPO POPULAR</p>
+                        <p class="text-sm text-gray-600">(Mayoría de Gobierno)</p>
+                    </div>
+
+                    <!-- VOTOS A FAVOR (OPOSICIÓN) - ROJO -->
+                    <div class="p-6 rounded-xl bg-red-50 border-4 border-red-600 shadow-lg">
+                        <p class="text-5xl font-black text-red-600">15 ✅</p>
+                        <p class="text-lg font-bold mt-2 text-red-600">OPOSICIÓN</p>
+                        <p class="text-sm text-gray-600">(PSOE, Con Málaga, Vox)</p>
+                    </div>
+                </div>
+
+                <!-- 2. BARRA VISUAL DE REPRESENTACIÓN (SIN TEXTO SOBREPUESTO) -->
+                <p class="text-center text-sm font-semibold mb-2 text-gray-700">Representación Proporcional de la Votación (31 Diputados)</p>
+                <div class="vote-bar h-10">
+                    <!-- PP (VOTO EN CONTRA): 16 Diputados (51.6%) - AZUL -->
+                    <div class="vote-no relative flex items-center justify-start text-white font-bold px-3" style="width: 51.6%;">
+                        <!-- Solo muestra el número de votos para claridad visual -->
+                        <span class="text-base font-bold">16</span>
+                    </div>
+                    <!-- PSOE + Otros (VOTO A FAVOR): 15 Diputados (48.4%) - ROJO -->
+                    <div class="vote-yes relative flex items-center justify-end text-white font-bold px-3" style="width: 48.4%;">
+                        <!-- Solo muestra el número de votos para claridad visual -->
+                        <span class="text-base font-bold">15</span>
+                    </div>
+                </div>
+
+                <div class="flex justify-between text-sm mt-3 font-semibold text-gray-700">
+                    <p class="text-blue-700">Votos en Contra (Mayoría)</p>
+                    <p class="text-red-600">Votos a Favor (Oposición)</p>
+                </div>
+                
+                <!-- CAJA DE RESULTADO -->
+                <div class="mt-8 text-center bg-gray-100 p-6 rounded-lg border border-red-300"> 
+                    <p class="text-2xl font-extrabold text-red-700">MOCIÓN RECHAZADA</p>
+                    <p class="text-lg text-gray-800 mt-2">
+                        La mayoría absoluta del <strong class="text-blue-700">Partido Popular (16 votos)</strong> en la Diputación de Málaga rechazó la propuesta, asegurando su fracaso por un solo voto de diferencia.
+                    </p>
+                </div>
+                
+                <!-- CTA Secundario Volver -->
+                <div class="text-center mt-12">
+                     <a href="https://psoederonda.github.io/examenes-carnet/" target="_blank" class="cta-button inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full text-lg shadow-xl uppercase tracking-wider transition duration-300">
+                        ¡PASA A LA ACCIÓN! &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-4 text-sm">
+            <p class="text-center">&copy; 2025 Campaña Ciudadana. Documentación sobre la Moción presentada.</p>
+            <p class="mt-2 text-center">Promoviendo la Cohesión Territorial en Ronda y Comarca.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
